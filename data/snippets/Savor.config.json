@@ -1,0 +1,9 @@
+{
+    "code": 404,
+    "msg": "file does not exist",
+    "data": null,
+    "buttonSavor-dark": "0",
+    "buttonvinegar": "0",
+    "buttonocean": "1",
+    "buttonmountain": "0"
+}
